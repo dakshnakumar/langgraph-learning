@@ -1,0 +1,21 @@
+[project]
+name = "langgraph-harshneel"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "google-api-python-client>=2.194.0",
+    "google-search-results>=2.4.2",
+    "grandalf>=0.8",
+    "langchain>=1.2.15",
+    "langchain-classic>=1.0.3",
+    "langchain-community>=0.4.1",
+    "langchain-google-community[search]>=3.0.5",
+    "langchain-google-genai>=4.2.1",
+    "langchain-tavily>=0.2.18",
+    "langchainhub>=0.1.21",
+    "langgraph>=1.1.6",
+    "python-dotenv>=1.2.2",
+    "tavily-python>=0.7.23",
+]
