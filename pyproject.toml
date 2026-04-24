@@ -13,9 +13,11 @@ dependencies = [
     "langchain-community>=0.4.1",
     "langchain-google-community[search]>=3.0.5",
     "langchain-google-genai>=4.2.1",
+    "langchain-groq>=1.1.2",
     "langchain-tavily>=0.2.18",
     "langchainhub>=0.1.21",
     "langgraph>=1.1.6",
+    "langgraph-checkpoint-sqlite>=3.0.3",
     "python-dotenv>=1.2.2",
     "tavily-python>=0.7.23",
 ]
